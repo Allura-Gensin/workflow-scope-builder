@@ -14,6 +14,20 @@ The visitor answers five plain-language questions:
 The app then recommends a sensible starting path: a workflow plan, a small
 workflow build, a connector test, a small web tool, or a careful scope review.
 
+## Scope your workflow
+
+If you want help turning one file-based process, one team-owned tool, or a
+small browser tool into a written build plan:
+
+- $125 workflow plan
+- $500 small file-based or one-tool build
+- Small browser tools from $300 after written scope
+
+[Start a public, nonbinding scope conversation](https://github.com/Allura-Gensin/workflow-scope-builder/issues/new?template=scope-request.yml&title=%5Bworkflow-scope-builder-readme%5D%20Scope%20conversation)
+
+Use a general, made-up example. Do not include passwords, customer records,
+personal information, or private business details.
+
 ## What it demonstrates
 
 - A responsive React interface for desktop and mobile.
@@ -51,15 +65,6 @@ npm test
 
 The test command builds the app and checks the rendered title, core copy,
 privacy boundary, request path, and removal of starter content.
-
-## Scope a similar build
-
-Use the structured request template:
-
-https://github.com/Allura-Gensin/workflow-scope-builder/issues/new?template=scope-request.yml
-
-Do not include passwords, customer records, personal information, or private
-business details.
 
 ## Status
 
