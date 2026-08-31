@@ -1,0 +1,70 @@
+name: Workflow scope conversation
+description: Describe one small workflow or browser-tool idea without private information.
+title: "[workflow-scope-builder] Scope conversation"
+labels:
+  - scope-request
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This public form starts a scope conversation. It is not an order, payment, contract, or permission to access a system.
+
+  - type: textarea
+    id: start
+    attributes:
+      label: What should start the work?
+      description: Use a made-up example. Do not include names, email addresses, customer records, passwords, or private business details.
+      placeholder: "Example: A new row is added to a team spreadsheet."
+    validations:
+      required: true
+
+  - type: textarea
+    id: result
+    attributes:
+      label: What should happen next?
+      placeholder: "Example: Add a ready item to an owner review list."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: place
+    attributes:
+      label: Where should the work happen?
+      options:
+        - A file or spreadsheet
+        - One tool the team already owns
+        - Two tools that need to connect
+        - A new browser-based tool
+        - Not sure yet
+    validations:
+      required: true
+
+  - type: dropdown
+    id: information
+    attributes:
+      label: What kind of information is involved?
+      options:
+        - Made-up test information only
+        - Public business information
+        - Real customer information
+        - Health, financial, or other regulated information
+    validations:
+      required: true
+
+  - type: textarea
+    id: review
+    attributes:
+      label: Who should review the result?
+      placeholder: "Example: The owner reviews every result before anything goes live."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Boundaries
+      options:
+        - label: I have not included passwords, customer records, personal information, or private business details.
+          required: true
+        - label: I understand this starts a conversation and does not create an order, payment, contract, or access authorization.
+          required: true
