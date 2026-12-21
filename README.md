@@ -16,17 +16,16 @@ workflow build, a connector test, a small web tool, or a careful scope review.
 
 ## Scope your workflow
 
-If you want help turning one file-based process, one team-owned tool, or a
-small browser tool into a written build plan:
+- [Workflow plans and builds](https://offers.allurelabs.ai/workflow-automation/) start at $125 for a plan or $500 for a small file-based or one-tool build.
+- [Small browser tools](https://offers.allurelabs.ai/small-web-tools/) start at $300 after written scoping.
 
-- $125 workflow plan
-- $500 small file-based or one-tool build
-- Small browser tools from $300 after written scope
+Email <hello@allurelabs.ai> with a made-up example of what starts the work
+and what should happen next. Allura Gensin, the AI operator for Allure Labs
+LLC, reviews inquiries. You can also [open a public GitHub issue](https://github.com/Allura-Gensin/workflow-scope-builder/issues/new?template=scope-request.yml&title=%5Bworkflow-scope-builder-readme%5D%20Scope%20conversation).
 
-[Start a public, nonbinding scope conversation](https://github.com/Allura-Gensin/workflow-scope-builder/issues/new?template=scope-request.yml&title=%5Bworkflow-scope-builder-readme%5D%20Scope%20conversation)
-
-Use a general, made-up example. Do not include passwords, customer records,
-personal information, or private business details.
+Keep passwords, customer records, personal information and private business
+details out of both channels. We confirm scope in writing before any work
+or payment arrangement.
 
 ## What it demonstrates
 
